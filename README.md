@@ -23,6 +23,7 @@ My Java solutions to LeetCode DSA problems
 | [0485-max-consecutive-ones](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0682-baseball-game) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1929-concatenation-of-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -100,6 +101,7 @@ My Java solutions to LeetCode DSA problems
 ## Prefix Sum
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1480-running-sum-of-1d-array) |
 ## Simulation
 |  |
@@ -141,4 +143,8 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0682-baseball-game) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->

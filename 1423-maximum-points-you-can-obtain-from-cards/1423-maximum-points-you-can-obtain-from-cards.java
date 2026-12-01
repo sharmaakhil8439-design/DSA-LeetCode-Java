@@ -1,28 +1,27 @@
+
 class Solution {
     public int maxScore(int[] cardPoints, int k) {
+        int lsum = 0;
+        int rsum = 0;
+        int maxSum = 0;
         int n = cardPoints.length;
 
-        int totalSum = 0;
-        for (int num : cardPoints) {
-            totalSum += num;
+        for (int i = 0; i < k; i++) {
+            lsum += cardPoints[i];
         }
 
-        int windowSize = n - k;
-        int windowSum = 0;
+        maxSum = lsum;
 
-        for (int i = 0; i < windowSize; i++) {
-            windowSum += cardPoints[i];
+        int rIndex = n - 1;
+
+        for (int i = k - 1; i >= 0; i--) {
+            lsum -= cardPoints[i];
+            rsum += cardPoints[rIndex];
+            rIndex--;
+
+            maxSum = Math.max(maxSum, lsum + rsum);
         }
 
-        int minSum = windowSum;
-
-        for (int i = windowSize; i < n; i++) {
-            windowSum += cardPoints[i];
-            windowSum -= cardPoints[i - windowSize];
-
-            minSum = Math.min(minSum, windowSum);
-        }
-
-        return totalSum - minSum;
+        return maxSum;
     }
 }

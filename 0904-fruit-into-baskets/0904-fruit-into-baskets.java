@@ -8,9 +8,10 @@ class Solution {
 
         while(r < fruits.length) {
 
-            mpp.put(fruits[r], mpp.getOrDefault(fruits[r], 0) + 1);
+            mpp.put(fruits[r],
+                mpp.getOrDefault(fruits[r], 0) + 1);
 
-            if(mpp.size() > 2) {
+            while(mpp.size() > 2) {
 
                 mpp.put(fruits[l], mpp.get(fruits[l]) - 1);
 
@@ -21,10 +22,8 @@ class Solution {
                 l++;
             }
 
-            if(mpp.size() <= 2) {
-                int len = r - l + 1;
-                maxLen = Math.max(maxLen, len);
-            }
+            int len = r - l + 1;
+            maxLen = Math.max(maxLen, len);
 
             r++;
         }

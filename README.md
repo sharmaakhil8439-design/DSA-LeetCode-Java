@@ -20,6 +20,7 @@ My Java solutions to LeetCode DSA problems
 | [0137-single-number-ii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0260-single-number-iii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0682-baseball-game) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
@@ -42,6 +43,7 @@ My Java solutions to LeetCode DSA problems
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 ## String
 |  |
 | ------- |
@@ -119,6 +121,7 @@ My Java solutions to LeetCode DSA problems
 | ------- |
 | [0047-permutations-ii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0088-merge-sorted-array) |
+| [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Depth-First Search
 |  |
@@ -160,4 +163,12 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->

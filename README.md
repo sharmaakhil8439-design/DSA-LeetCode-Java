@@ -36,6 +36,7 @@ My Java solutions to LeetCode DSA problems
 | ------- |
 | [0001-two-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -53,6 +54,7 @@ My Java solutions to LeetCode DSA problems
 | [0079-word-search](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0344-reverse-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -158,6 +160,7 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |

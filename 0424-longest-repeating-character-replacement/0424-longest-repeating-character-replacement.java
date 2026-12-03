@@ -8,11 +8,7 @@ class Solution {
             maxF = Math.max(maxF, hash[s.charAt(r) - 'A']);
             while (((r - l + 1) - maxF) > k) {
                 hash[s.charAt(l) - 'A']--;
-                
-                maxF = 0;
-                for (int i = 0; i < 26; i++) {
-                    maxF = Math.max(maxF, hash[i]);
-                }
+               
                 l++;
             }
             

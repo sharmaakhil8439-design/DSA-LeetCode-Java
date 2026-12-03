@@ -12,6 +12,7 @@ My Java solutions to LeetCode DSA problems
 | [0046-permutations](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0088-merge-sorted-array) |
@@ -56,6 +57,7 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0338-counting-bits) |
 ## Backtracking
@@ -166,6 +168,7 @@ My Java solutions to LeetCode DSA problems
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |

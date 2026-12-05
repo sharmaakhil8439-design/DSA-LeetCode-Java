@@ -24,6 +24,7 @@ My Java solutions to LeetCode DSA problems
 | [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0682-baseball-game) |
+| [0896-monotonic-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |

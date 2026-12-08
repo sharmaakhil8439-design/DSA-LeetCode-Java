@@ -27,6 +27,7 @@ My Java solutions to LeetCode DSA problems
 | [0896-monotonic-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
+| [0992-subarrays-with-k-different-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -43,6 +44,7 @@ My Java solutions to LeetCode DSA problems
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
+| [0992-subarrays-with-k-different-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
@@ -159,6 +161,7 @@ My Java solutions to LeetCode DSA problems
 ## Counting
 |  |
 | ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Stack
 |  |
@@ -171,6 +174,7 @@ My Java solutions to LeetCode DSA problems
 | [0424-longest-repeating-character-replacement](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
+| [0992-subarrays-with-k-different-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |

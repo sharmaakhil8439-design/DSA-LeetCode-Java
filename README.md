@@ -194,4 +194,8 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->

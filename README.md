@@ -71,6 +71,7 @@ My Java solutions to LeetCode DSA problems
 | [0055-jump-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0338-counting-bits) |
+| [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -111,6 +112,7 @@ My Java solutions to LeetCode DSA problems
 | [0029-divide-two-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1922-count-good-numbers) |
@@ -118,6 +120,7 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1922-count-good-numbers) |
 ## Prefix Sum
 |  |
@@ -198,4 +201,8 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1791-find-center-of-star-graph) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

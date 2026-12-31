@@ -69,6 +69,7 @@ My Java solutions to LeetCode DSA problems
 | ------- |
 | [0022-generate-parentheses](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
@@ -110,6 +111,7 @@ My Java solutions to LeetCode DSA problems
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0029-divide-two-integers) |
+| [0070-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
@@ -204,5 +206,6 @@ My Java solutions to LeetCode DSA problems
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

@@ -24,6 +24,7 @@ My Java solutions to LeetCode DSA problems
 | [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0682-baseball-game) |
+| [0746-min-cost-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
 | [0896-monotonic-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
@@ -73,6 +74,7 @@ My Java solutions to LeetCode DSA problems
 | [0131-palindrome-partitioning](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
 ## Backtracking
 |  |
 | ------- |

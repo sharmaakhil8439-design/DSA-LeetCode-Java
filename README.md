@@ -22,6 +22,7 @@ My Java solutions to LeetCode DSA problems
 | [0198-house-robber](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0213-house-robber-ii) |
 | [0260-single-number-iii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0260-single-number-iii) |
+| [0416-partition-equal-subset-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0485-max-consecutive-ones) |
@@ -79,6 +80,7 @@ My Java solutions to LeetCode DSA problems
 | [0198-house-robber](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0338-counting-bits) |
+| [0416-partition-equal-subset-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0746-min-cost-climbing-stairs) |
 ## Backtracking
@@ -216,4 +218,12 @@ My Java solutions to LeetCode DSA problems
 | ------- |
 | [0070-climbing-stairs](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0509-fibonacci-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->

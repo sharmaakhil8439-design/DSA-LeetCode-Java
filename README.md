@@ -50,6 +50,7 @@ My Java solutions to LeetCode DSA problems
 | [0992-subarrays-with-k-different-integers](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1796-second-largest-digit-in-a-string) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
 |  |
@@ -67,6 +68,7 @@ My Java solutions to LeetCode DSA problems
 | [0344-reverse-string](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sharmaakhil8439-design/DSA-LeetCode-Java/tree/master/1796-second-largest-digit-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
